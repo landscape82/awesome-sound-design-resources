@@ -250,6 +250,7 @@
 - **[FindKeyBPM](https://findkeybpm.com/)** 🆓 🌐 - Browser-based key and BPM analyzer with Camelot codes; files are analyzed locally and never uploaded.
 - **[FLAC & Hi-Res Audio Checker](https://theaudiostuff.com/tools/hires-audio-checker/)** 🆓 🌐 - Browser-based FFT spectrum view of an audio file that shows where the frequency content stops and whether a sharp cutoff or lossy source is visible.
 - **[Online Tone Generator](https://onlinetonegenerator.com/)** 🆓 🌐 - Web-based tone and noise generator.
+- **[Online Tone Generator (20 Hz–20 kHz)](https://online-tone-generator.com/)** 🆓 🌐 - Browser tone generator with sine, square, triangle and sawtooth waveforms.
 - **[Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/)** 🆓 🌐 - Browser-based audio-to-MIDI converter using Spotify's Basic Pitch model, with a piano-roll preview; files are processed locally and never uploaded.
 - **[RemoveVocals](https://removevocals.app/)** 🆓 🌐 - Free vocal remover that runs in your browser. The model runs on your computer, so your audio is never uploaded.
 - **[Saturalabs Audio Waveform Viewer](https://www.saturalabs.com/audio-waveform-viewer)** 🆓 🌐 - Inspect short MP3 or WAV waveforms locally and export a static SVG or PNG image.
