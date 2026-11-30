@@ -2,8 +2,14 @@
 
 Entries below are appended automatically by the `readme-sync.yml` workflow whenever a merge to `main` adds new resources to `README.md`. An entry counts as new when both its name and its URL weren't in the list before (renamed, edited or moved entries aren't logged). Each block is timestamped (UTC) and lists the added lines verbatim.
 
-<!-- changelog-last-sha: 43f7d27783c619085ced276d138161a0a89b4d52 -->
+<!-- changelog-last-sha: dc4888b616deff5187dc425e0d756e7bd4999221 -->
 <!-- changelog-entries-start -->
+## 2026-11-30 14:22 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/dc4888b616deff5187dc425e0d756e7bd4999221
+
+- **[RemoveVocals](https://removevocals.app/)** 🆓 🌐 - Free vocal remover that runs in your browser. The model runs on your computer, so your audio is never uploaded.
+
 ## 2026-11-29 14:20 UTC
 
 Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/43f7d27783c619085ced276d138161a0a89b4d52
