@@ -268,6 +268,7 @@
 
 ## 📚 Sound Libraries & Datasets
 
+- **[AI Chat Sounds](https://canni22.github.io/ai-chat-sounds/)** 🆓 🌐 - Sound cues for AI chat interfaces (send, thinking, streaming, done, errors, voice) with a small Web Audio player, CC BY 4.0.
 - **[AudioSet](https://research.google.com/audioset/)** 🆓 🌐 - Large-scale audio event dataset and analysis tools.
 - **[BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)** 💰 🌐 - Archive of over 30,000 BBC sound effects, free for personal, educational and research use.
 - **[DailySounds](https://dailysounds.org/?ref=asdlist)** 🆓 🌐 - Free sound effects library for games, videos and podcasts, with commercial use allowed and credit optional.
