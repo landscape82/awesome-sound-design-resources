@@ -2,8 +2,32 @@
 
 Entries below are appended automatically by the `readme-sync.yml` workflow whenever a merge to `main` adds new resources to `README.md`. An entry counts as new when both its name and its URL weren't in the list before (renamed, edited or moved entries aren't logged). Each block is timestamped (UTC) and lists the added lines verbatim.
 
-<!-- changelog-last-sha: 704b182aa2945faccc803436d3fecd3953c2856f -->
+<!-- changelog-last-sha: dc4888b616deff5187dc425e0d756e7bd4999221 -->
 <!-- changelog-entries-start -->
+## 2026-11-30 14:22 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/dc4888b616deff5187dc425e0d756e7bd4999221
+
+- **[RemoveVocals](https://removevocals.app/)** 🆓 🌐 - Free vocal remover that runs in your browser. The model runs on your computer, so your audio is never uploaded.
+
+## 2026-11-29 14:20 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/43f7d27783c619085ced276d138161a0a89b4d52
+
+- **[Retro SFX Lab](https://secondwindmc.github.io/retro-sfx-lab.html)** 🆓 🌐 - Browser-based retro game sound effect generator with pitch sweeps, noise control, presets, randomization, and local WAV export.
+
+## 2026-11-25 14:53 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/50b6152d734b6f78f1e2ca4bb1ad5d0d64cf7db5
+
+- **[SoundTool](https://soundtool.tools)** 🆓 🌐 - Free browser-based virtual instruments (piano, drums, bass, beat maker) and audio utilities, in 14 languages.
+
+## 2026-11-25 14:11 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/a60cc034d450594f2cbd9c32b5ec49ec27c7d2d6
+
+- **[Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/)** 🆓 🌐 - Browser-based audio-to-MIDI converter using Spotify's Basic Pitch model, with a piano-roll preview; files are processed locally and never uploaded.
+
 ## 2026-11-09 16:01 UTC
 
 Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/704b182aa2945faccc803436d3fecd3953c2856f
