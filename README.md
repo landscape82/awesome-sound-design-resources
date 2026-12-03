@@ -246,6 +246,7 @@
 ### 📈 Online Analysis & Utilities
 
 - **[Audio Joiner](https://audio-joiner.com/)** 🆓 🌐 - Simple online tool for joining audio files.
+- **[Audio Visualizer Online](https://audiovisualizeronline.com/)** 🆓 🌐 - Browser-based Web Audio and WebCodecs audio visualizer with 15 modes (spectrum bars, radial rings, live mic, lyric videos, Spotify Canvas, sound wave art) and local MP4, WebM, PNG, and SVG export; files are processed locally and never uploaded.
 - **[FindKeyBPM](https://findkeybpm.com/)** 🆓 🌐 - Browser-based key and BPM analyzer with Camelot codes; files are analyzed locally and never uploaded.
 - **[FLAC & Hi-Res Audio Checker](https://theaudiostuff.com/tools/hires-audio-checker/)** 🆓 🌐 - Browser-based FFT spectrum view of an audio file that shows where the frequency content stops and whether a sharp cutoff or lossy source is visible.
 - **[Online Tone Generator](https://onlinetonegenerator.com/)** 🆓 🌐 - Web-based tone and noise generator.
