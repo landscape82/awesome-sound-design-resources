@@ -245,6 +245,7 @@
 
 ### 📈 Online Analysis & Utilities
 
+- **[ADR Three-Beep Placement](https://kit.chcbz.net/tools/adr-three-beep/)** 🆓 🌐 - Place three dialogue replacement cue points and a line-in point, then export Audacity point labels; no audio is generated.
 - **[Audio Joiner](https://audio-joiner.com/)** 🆓 🌐 - Simple online tool for joining audio files.
 - **[FindKeyBPM](https://findkeybpm.com/)** 🆓 🌐 - Browser-based key and BPM analyzer with Camelot codes; files are analyzed locally and never uploaded.
 - **[FLAC & Hi-Res Audio Checker](https://theaudiostuff.com/tools/hires-audio-checker/)** 🆓 🌐 - Browser-based FFT spectrum view of an audio file that shows where the frequency content stops and whether a sharp cutoff or lossy source is visible.
