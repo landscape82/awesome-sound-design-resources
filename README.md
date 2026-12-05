@@ -245,6 +245,7 @@
 
 ### 📈 Online Analysis & Utilities
 
+- **[ADR Three-Beep Placement](https://kit.chcbz.net/tools/adr-three-beep/)** 🆓 🌐 - Place three dialogue replacement cue points and a line-in point, then export Audacity point labels; no audio is generated.
 - **[Audio Joiner](https://audio-joiner.com/)** 🆓 🌐 - Simple online tool for joining audio files.
 - **[ConvertirAudioAmp3](https://convertiraudioamp3.com/)** 🆓 🌐 - Free online audio-to-MP3 converter with trimming, mixing, and compression tools; no signup required, files processed on the server.
 - **[FindKeyBPM](https://findkeybpm.com/)** 🆓 🌐 - Browser-based key and BPM analyzer with Camelot codes; files are analyzed locally and never uploaded.
