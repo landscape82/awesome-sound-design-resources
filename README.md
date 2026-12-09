@@ -247,18 +247,26 @@
 ### 📈 Online Analysis & Utilities
 
 - **[Audio Joiner](https://audio-joiner.com/)** 🆓 🌐 - Simple online tool for joining audio files.
+- **[ConvertirAudioAmp3](https://convertiraudioamp3.com/)** 🆓 🌐 - Free online audio-to-MP3 converter with trimming, mixing, and compression tools; no signup required, files processed on the server.
 - **[FindKeyBPM](https://findkeybpm.com/)** 🆓 🌐 - Browser-based key and BPM analyzer with Camelot codes; files are analyzed locally and never uploaded.
 - **[FLAC & Hi-Res Audio Checker](https://theaudiostuff.com/tools/hires-audio-checker/)** 🆓 🌐 - Browser-based FFT spectrum view of an audio file that shows where the frequency content stops and whether a sharp cutoff or lossy source is visible.
 - **[Online Tone Generator](https://onlinetonegenerator.com/)** 🆓 🌐 - Web-based tone and noise generator.
+- **[Online Tone Generator (20 Hz–20 kHz)](https://online-tone-generator.com/)** 🆓 🌐 - Browser tone generator with sine, square, triangle and sawtooth waveforms.
+- **[Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/)** 🆓 🌐 - Browser-based audio-to-MIDI converter using Spotify's Basic Pitch model, with a piano-roll preview; files are processed locally and never uploaded.
+- **[RemoveVocals](https://removevocals.app/)** 🆓 🌐 - Free vocal remover that runs in your browser. The model runs on your computer, so your audio is never uploaded.
 - **[Saturalabs Audio Waveform Viewer](https://www.saturalabs.com/audio-waveform-viewer)** 🆓 🌐 - Inspect short MP3 or WAV waveforms locally and export a static SVG or PNG image.
+- **[SpeakerEject Surround Sound Test](https://speakereject.com/surround-sound-test/)** 🆓 🌐 - Free 5.1 and 7.1 tone and spoken-channel files for checking output routing on compatible playback systems.
 - **[The Audio Stuff Signal Generator](https://theaudiostuff.com/tools/signal-generator/)** 🆓 🌐 - Browser-based test signal generator for sine, square, triangle and sawtooth tones, white, pink, brown, blue and violet noise, frequency sweeps, and channel and polarity checks.
 - **[Wavacity](https://wavacity.com/)** 🆓 🌐 - An online audio editor based on the Audacity codebase that runs in a web browser.
+- **[WaveTinker](https://wavetinker.com/)** 🆓 🌐 - Browser audio studio with 39 tools (slowed + reverb, bass boost, 8D, trim, convert, BPM and key finder); files are processed locally and never uploaded.
 
 ### 📶 Web Synthesizers & Instruments
 
 - **[BFXR](https://www.bfxr.net/)** 🆓 🌐 🖥️ - Sound effect generator (a fork of SFXR) with an interface for creating a wide range of procedural sound effects.
 - **[Gibber](https://gibber.cc/)** 🆓 🌐 - Live coding environment for audio and graphics in the browser.
 - **[p5.sound](https://p5js.org/reference/#/libraries/p5.sound)** 🆓 - Audio library for creative coding in the browser.
+- **[Retro SFX Lab](https://secondwindmc.github.io/retro-sfx-lab.html)** 🆓 🌐 - Browser-based retro game sound effect generator with pitch sweeps, noise control, presets, randomization, and local WAV export.
+- **[SoundTool](https://soundtool.tools)** 🆓 🌐 - Free browser-based virtual instruments (piano, drums, bass, beat maker) and audio utilities, in 14 languages.
 - **[Tone.js](https://tonejs.github.io/)** 🆓 - Web Audio framework for creating interactive music in the browser.
 - **[VolcaShare](https://volcashare.com/)** 🆓 🌐 - Online patch-sharing tool with browser emulators of the KORG Volca Bass and Volca Keys.
 - **[Web Audio Modules](https://www.webaudiomodules.org/)** 🆓 - Plugin standard for web-based audio applications.
