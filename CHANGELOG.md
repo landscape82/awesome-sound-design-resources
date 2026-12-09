@@ -2,8 +2,14 @@
 
 Entries below are appended automatically by the `readme-sync.yml` workflow whenever a merge to `main` adds new resources to `README.md`. An entry counts as new when both its name and its URL weren't in the list before (renamed, edited or moved entries aren't logged). Each block is timestamped (UTC) and lists the added lines verbatim.
 
-<!-- changelog-last-sha: 07ea2fe2e50d23c4b1228ea90a58782f97f19fa8 -->
+<!-- changelog-last-sha: b2be6e90c3d4f42763317da0279eb07d830b0952 -->
 <!-- changelog-entries-start -->
+## 2026-12-09 13:49 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/b2be6e90c3d4f42763317da0279eb07d830b0952
+
+- **[WaveTinker](https://wavetinker.com/)** 🆓 🌐 - Browser audio studio with 39 tools (slowed + reverb, bass boost, 8D, trim, convert, BPM and key finder); files are processed locally and never uploaded.
+
 ## 2026-12-09 12:50 UTC
 
 Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/07ea2fe2e50d23c4b1228ea90a58782f97f19fa8
