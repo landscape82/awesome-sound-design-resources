@@ -2,8 +2,14 @@
 
 Entries below are appended automatically by the `readme-sync.yml` workflow whenever a merge to `main` adds new resources to `README.md`. An entry counts as new when both its name and its URL weren't in the list before (renamed, edited or moved entries aren't logged). Each block is timestamped (UTC) and lists the added lines verbatim.
 
-<!-- changelog-last-sha: b2be6e90c3d4f42763317da0279eb07d830b0952 -->
+<!-- changelog-last-sha: 7fefd7a6113fed6babe814f79f0270b538baea43 -->
 <!-- changelog-entries-start -->
+## 2026-12-09 14:02 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/7fefd7a6113fed6babe814f79f0270b538baea43
+
+- **[Sounds of the Adriatic](https://sound.marespot.com/)** 🆓 🌐 - Dark sound map of the Croatian coast: tap a pin to play free CC0/CC-BY field recordings (creator + license on every pin).
+
 ## 2026-12-09 13:49 UTC
 
 Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/b2be6e90c3d4f42763317da0279eb07d830b0952
