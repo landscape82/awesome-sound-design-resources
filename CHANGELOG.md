@@ -2,8 +2,14 @@
 
 Entries below are appended automatically by the `readme-sync.yml` workflow whenever a merge to `main` adds new resources to `README.md`. An entry counts as new when both its name and its URL weren't in the list before (renamed, edited or moved entries aren't logged). Each block is timestamped (UTC) and lists the added lines verbatim.
 
-<!-- changelog-last-sha: 3a7d5cf64ee50b41b81d9352b56e1d9ee788bb13 -->
+<!-- changelog-last-sha: 07ea2fe2e50d23c4b1228ea90a58782f97f19fa8 -->
 <!-- changelog-entries-start -->
+## 2026-12-09 12:50 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/07ea2fe2e50d23c4b1228ea90a58782f97f19fa8
+
+- **[Online Tone Generator (20 Hz–20 kHz)](https://online-tone-generator.com/)** 🆓 🌐 - Browser tone generator with sine, square, triangle and sawtooth waveforms.
+
 ## 2026-12-05 14:00 UTC
 
 Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/3a7d5cf64ee50b41b81d9352b56e1d9ee788bb13
