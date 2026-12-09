@@ -2,8 +2,26 @@
 
 Entries below are appended automatically by the `readme-sync.yml` workflow whenever a merge to `main` adds new resources to `README.md`. An entry counts as new when both its name and its URL weren't in the list before (renamed, edited or moved entries aren't logged). Each block is timestamped (UTC) and lists the added lines verbatim.
 
-<!-- changelog-last-sha: dc4888b616deff5187dc425e0d756e7bd4999221 -->
+<!-- changelog-last-sha: 07ea2fe2e50d23c4b1228ea90a58782f97f19fa8 -->
 <!-- changelog-entries-start -->
+## 2026-12-09 12:50 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/07ea2fe2e50d23c4b1228ea90a58782f97f19fa8
+
+- **[Online Tone Generator (20 Hz–20 kHz)](https://online-tone-generator.com/)** 🆓 🌐 - Browser tone generator with sine, square, triangle and sawtooth waveforms.
+
+## 2026-12-05 14:00 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/3a7d5cf64ee50b41b81d9352b56e1d9ee788bb13
+
+- **[ConvertirAudioAmp3](https://convertiraudioamp3.com/)** 🆓 🌐 - Free online audio-to-MP3 converter with trimming, mixing, and compression tools; no signup required, files processed on the server.
+
+## 2026-12-03 11:51 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/89de8f1e1ad5f59a8a89e826000f5b62afcb78e3
+
+- **[SpeakerEject Surround Sound Test](https://speakereject.com/surround-sound-test/)** 🆓 🌐 - Free 5.1 and 7.1 tone and spoken-channel files for checking output routing on compatible playback systems.
+
 ## 2026-11-30 14:22 UTC
 
 Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/dc4888b616deff5187dc425e0d756e7bd4999221
