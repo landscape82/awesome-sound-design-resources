@@ -263,6 +263,7 @@
 ### 📶 Web Synthesizers & Instruments
 
 - **[BFXR](https://www.bfxr.net/)** 🆓 🌐 🖥️ - Sound effect generator (a fork of SFXR) with an interface for creating a wide range of procedural sound effects.
+- **[BrowserTones](https://browsertones.com/)** 🆓 🌐 - Shape the sound of a live guitar with a virtual amp, cabinet and effects by describing a tone in words.
 - **[Gibber](https://gibber.cc/)** 🆓 🌐 - Live coding environment for audio and graphics in the browser.
 - **[p5.sound](https://p5js.org/reference/#/libraries/p5.sound)** 🆓 - Audio library for creative coding in the browser.
 - **[Retro SFX Lab](https://secondwindmc.github.io/retro-sfx-lab.html)** 🆓 🌐 - Browser-based retro game sound effect generator with pitch sweeps, noise control, presets, randomization, and local WAV export.
