@@ -132,6 +132,7 @@
 - **[BirdNET](https://birdnet.cornell.edu/)** 🆓 📱 🌐 - Machine-learning tool for identifying bird species in field recordings.
 - **[BWF MetaEdit](https://mediaarea.net/BWFMetaEdit)** 🆓 🖥️ - Open-source editor for embedding, validating and exporting Broadcast WAV metadata in recordings.
 - **[radio aporee ::: maps](https://aporee.org/maps/)** 🆓 🌐 - Global sound map of field recordings, open for listening and contributing.
+- **[Sounds of the Adriatic](https://sound.marespot.com/)** 🆓 🌐 - Dark sound map of the Croatian coast: tap a pin to play free CC0/CC-BY field recordings (creator + license on every pin).
 
 ## 📊 Analysis & Visualization
 
@@ -246,13 +247,18 @@
 ### 📈 Online Analysis & Utilities
 
 - **[Audio Joiner](https://audio-joiner.com/)** 🆓 🌐 - Simple online tool for joining audio files.
+- **[ConvertirAudioAmp3](https://convertiraudioamp3.com/)** 🆓 🌐 - Free online audio-to-MP3 converter with trimming, mixing, and compression tools; no signup required, files processed on the server.
 - **[FindKeyBPM](https://findkeybpm.com/)** 🆓 🌐 - Browser-based key and BPM analyzer with Camelot codes; files are analyzed locally and never uploaded.
 - **[FLAC & Hi-Res Audio Checker](https://theaudiostuff.com/tools/hires-audio-checker/)** 🆓 🌐 - Browser-based FFT spectrum view of an audio file that shows where the frequency content stops and whether a sharp cutoff or lossy source is visible.
 - **[Online Tone Generator](https://onlinetonegenerator.com/)** 🆓 🌐 - Web-based tone and noise generator.
+- **[Online Tone Generator (20 Hz–20 kHz)](https://online-tone-generator.com/)** 🆓 🌐 - Browser tone generator with sine, square, triangle and sawtooth waveforms.
 - **[Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/)** 🆓 🌐 - Browser-based audio-to-MIDI converter using Spotify's Basic Pitch model, with a piano-roll preview; files are processed locally and never uploaded.
+- **[RemoveVocals](https://removevocals.app/)** 🆓 🌐 - Free vocal remover that runs in your browser. The model runs on your computer, so your audio is never uploaded.
 - **[Saturalabs Audio Waveform Viewer](https://www.saturalabs.com/audio-waveform-viewer)** 🆓 🌐 - Inspect short MP3 or WAV waveforms locally and export a static SVG or PNG image.
+- **[SpeakerEject Surround Sound Test](https://speakereject.com/surround-sound-test/)** 🆓 🌐 - Free 5.1 and 7.1 tone and spoken-channel files for checking output routing on compatible playback systems.
 - **[The Audio Stuff Signal Generator](https://theaudiostuff.com/tools/signal-generator/)** 🆓 🌐 - Browser-based test signal generator for sine, square, triangle and sawtooth tones, white, pink, brown, blue and violet noise, frequency sweeps, and channel and polarity checks.
 - **[Wavacity](https://wavacity.com/)** 🆓 🌐 - An online audio editor based on the Audacity codebase that runs in a web browser.
+- **[WaveTinker](https://wavetinker.com/)** 🆓 🌐 - Browser audio studio with 39 tools (slowed + reverb, bass boost, 8D, trim, convert, BPM and key finder); files are processed locally and never uploaded.
 
 ### 📶 Web Synthesizers & Instruments
 
