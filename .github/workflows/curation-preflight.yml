@@ -1,0 +1,33 @@
+name: Editorial preflight
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  editorial-preflight:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: Advisory review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          if [ ! -f .github/scripts/curation-preflight.mjs ]; then
+            echo "Editorial preflight becomes available once merged into main." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh api "repos/$GH_REPO/pulls/$PR_NUMBER/files" --paginate --slurp > /tmp/curation-pr-files.json
+          node .github/scripts/curation-preflight.mjs /tmp/curation-pr-files.json

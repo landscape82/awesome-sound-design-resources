@@ -26,6 +26,9 @@ jobs:
       - name: Validate list structure
         run: npm run validate
 
+      - name: Test curation automation
+        run: npm run test:curation
+
       - name: Run markdownlint
         run: npm run lint:md -- --config .markdownlint.json
 

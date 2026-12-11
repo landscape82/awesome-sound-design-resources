@@ -4,9 +4,10 @@
   "private": true,
   "description": "Tooling for linting and maintaining the Awesome Sound Design resources list.",
   "scripts": {
+    "test:curation": "node --test .github/scripts/curation-preflight.test.mjs",
     "validate": "node .github/scripts/validate.mjs",
     "export": "node .github/scripts/export.mjs",
-    "lint:md": "markdownlint README.md CONTRIBUTING.md CURATION_POLICY.md .github/MAINTAINER_RESPONSES.md",
+    "lint:md": "markdownlint README.md CONTRIBUTING.md CURATION_POLICY.md .github/MAINTAINER_RESPONSES.md .github/CURATION_MAINTENANCE.md",
     "lint:links": "markdown-link-check README.md --config .markdown-link-check.json"
   },
   "devDependencies": {
