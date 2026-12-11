@@ -41,3 +41,7 @@ Use neutral labels to track the editorial workflow. Self-submission is not groun
 | `scope: mismatch` | `F3D5D5` | Does not fit the collection's scope |
 
 Review existing open submissions individually after publishing the updated policy. Do not infer AI usage from a project's appearance or automatically close submissions using a score, label or model prediction.
+
+### Synchronize labels
+
+The configuration in [curation-labels.json](curation-labels.json) is the source of truth. Run `node .github/scripts/sync-curation-labels.mjs` from a locally authenticated GitHub CLI session for a dry run, then add `--apply` to create or update only these labels. Alternatively, run the **Sync curation labels** workflow manually after merging it into the default branch. Existing unrelated labels are preserved.

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "curation: under review",
+    "color": "DBEAFE",
+    "description": "Editorial review in progress"
+  },
+  {
+    "name": "curation: needs justification",
+    "color": "FEF3C7",
+    "description": "More evidence required"
+  },
+  {
+    "name": "curation: accepted",
+    "color": "D1FAE5",
+    "description": "Accepted on editorial grounds"
+  },
+  {
+    "name": "curation: declined",
+    "color": "FECACA",
+    "description": "Declined on editorial grounds"
+  },
+  {
+    "name": "curation: revisit later",
+    "color": "E0E7FF",
+    "description": "May be reconsidered if materially improved"
+  },
+  {
+    "name": "submission: affiliated",
+    "color": "E5E7EB",
+    "description": "Creator or representative disclosed affiliation"
+  },
+  {
+    "name": "scope: mismatch",
+    "color": "F3D5D5",
+    "description": "Does not fit the collection's scope"
+  }
+]
