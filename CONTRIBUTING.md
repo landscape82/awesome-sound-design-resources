@@ -1,14 +1,24 @@
 # 🙌 Want to Contribute?
 
-Contributions are welcome!
+Contributions are welcome! Before proposing a new resource, read our [Editorial & Curation Policy](CURATION_POLICY.md).
+
+## Editorial review
+
+This is an independently curated collection, not an exhaustive directory. Technical validation is necessary but does not guarantee inclusion. We prioritize originality, innovation, authenticity and creative or technical value.
+
+For new resources, explain their distinctive value compared with similar tools, provide evidence (a working demo, documentation, audio examples or source code where applicable), disclose any relevant affiliation and describe material third-party dependencies where relevant. AI-assisted and AI-powered projects are assessed by the same editorial standards as other resources.
+
+Maintain factual, non-promotional descriptions. Maintainers make the final editorial decision and may decline or defer a submission.
+
+## Adding a resource
 
 To add a new tool:
 
-1. Check that it's free or open source (preferred) and actively maintained — paid or freemium tools are welcome if they're notable for sound design, but must be marked with 💰 (see the legend at the top of the README)
+1. Check that it's free or open source (preferred) and actively maintained where applicable (established or historically significant resources may be exceptions) — paid or freemium tools are welcome if they're notable for sound design, but must be marked with 💰 (see the legend at the top of the README)
 2. Add it to the appropriate category with a brief description, in alphabetical order within the section (case-insensitive, so `FindKeyBPM` comes before `FLAC`); browser-based tools (🌐) go under the Web-Based Tools subsections
 3. Follow the format: `**[Name](link)** 🆓 🖥️ - Description.` — a price marker (🆓 or 💰) is required; add platform markers (🖥️ 🌐 📱) for end-user applications (see the legend at the top of the README)
 4. Keep descriptions concise but informative
-5. Ensure the tool is actually useful for sound design
+5. Ensure the tool offers meaningful creative, technical, educational or historical value for sound design, music creation or audio technology
 6. Check it isn't a duplicate of an existing entry elsewhere in the list
 7. Once merged - feel free to add yourself to this file!
 

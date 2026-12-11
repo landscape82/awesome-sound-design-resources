@@ -6,7 +6,7 @@
   "scripts": {
     "validate": "node .github/scripts/validate.mjs",
     "export": "node .github/scripts/export.mjs",
-    "lint:md": "markdownlint README.md CONTRIBUTING.md",
+    "lint:md": "markdownlint README.md CONTRIBUTING.md CURATION_POLICY.md",
     "lint:links": "markdown-link-check README.md --config .markdown-link-check.json"
   },
   "devDependencies": {

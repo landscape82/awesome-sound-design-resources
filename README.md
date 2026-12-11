@@ -6,6 +6,8 @@
 
 > A curated list of awesome - mostly open source - resources and tools for audio synthesis, audio production, signal processing, sound design and music creation & generation.
 
+**Curated, not collected.** We prioritize originality, innovation, authenticity and meaningful creative value, welcoming both traditional and AI-powered resources. This is an independent collection, not an exhaustive directory or a platform for product promotion. Before suggesting a resource, please read our [Editorial & Curation Policy](CURATION_POLICY.md) and [Contribution Guidelines](CONTRIBUTING.md).
+
 **🌐 Browse it as a website with search and filters: [landscape82.github.io/awesome-sound-design-resources](https://landscape82.github.io/awesome-sound-design-resources/)**
 
 **Legend:** 🆓 free / open source · 💰 paid, or free only with significant limits (demo, trial, non-commercial use, revenue cap) · 🖥️ desktop · 🌐 web · 📱 mobile — every entry has a price marker; platform markers are added to end-user applications (not libraries, languages or frameworks).
@@ -390,4 +392,4 @@
 
 ## 🤝 Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for how to suggest a resource, and [CHANGELOG.md](CHANGELOG.md) for what's been added recently.
+See our [Editorial & Curation Policy](CURATION_POLICY.md) for eligibility, [CONTRIBUTING.md](CONTRIBUTING.md) for how to suggest a resource, and [CHANGELOG.md](CHANGELOG.md) for what's been added recently.
