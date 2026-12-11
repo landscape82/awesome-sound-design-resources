@@ -49,6 +49,7 @@ const pageUrl = new URL(base, Astro.site).href;
         <div>
           <h1><span aria-hidden="true">{data.emoji}</span> {data.title}</h1>
           <p class="tagline">{description}</p>
+          <p class="tagline"><strong>Curated, not collected.</strong> Originality, innovation and meaningful creative value come first. <a href={`${data.repo}/blob/main/CURATION_POLICY.md`}>Read our curation policy</a>.</p>
           <p class="stats">
             <strong>{data.total}</strong> tools · <strong>{data.categories.length}</strong> categories
           </p>

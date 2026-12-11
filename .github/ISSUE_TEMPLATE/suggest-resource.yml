@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for the suggestion! Please make sure the resource isn't already in the list.
+        Thanks for the suggestion! This is an independently curated collection, not an exhaustive directory. Please read our [Editorial & Curation Policy](https://github.com/landscape82/awesome-sound-design-resources/blob/main/CURATION_POLICY.md) before submitting. Technical compliance does not guarantee inclusion.
 
         Comfortable with pull requests? You can add the entry to `README.md` yourself - see [CONTRIBUTING.md](https://github.com/landscape82/awesome-sound-design-resources/blob/main/CONTRIBUTING.md) for the format.
   - type: input
@@ -99,17 +99,37 @@ body:
     id: why
     attributes:
       label: Why does it belong here?
-      description: What it does and why it's useful for sound design, audio production or music creation.
+      description: Explain its creative, technical, educational or historical value and what distinguishes it from comparable resources.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and differentiation
+      description: Provide a working demo, documentation, audio examples or source code where applicable. Explain meaningful differences from alternatives.
+    validations:
+      required: true
+  - type: textarea
+    id: affiliation
+    attributes:
+      label: Affiliation and transparency
+      description: Disclose any relationship with the project (or state none) and material third-party APIs, models or services and usage restrictions, if relevant.
+    validations:
+      required: true
   - type: checkboxes
     id: checklist
     attributes:
       label: Checklist
       options:
-        - label: It's actively maintained
+        - label: Its maintenance status is accurately described (historical resources may qualify)
           required: true
         - label: If it's paid or freemium, I selected 💰 above
           required: true
-        - label: It's genuinely useful for sound design / audio production / music creation
+        - label: It offers meaningful value for sound design, audio production or music creation
+          required: true
+        - label: I have read the Editorial & Curation Policy and understand that inclusion is at the maintainers' discretion
+          required: true
+        - label: The description is factual and non-promotional
           required: true
         - label: It isn't already in the list
           required: true
