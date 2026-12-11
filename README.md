@@ -252,6 +252,7 @@
 - **[FLAC & Hi-Res Audio Checker](https://theaudiostuff.com/tools/hires-audio-checker/)** 🆓 🌐 - Browser-based FFT spectrum view of an audio file that shows where the frequency content stops and whether a sharp cutoff or lossy source is visible.
 - **[Online Tone Generator](https://onlinetonegenerator.com/)** 🆓 🌐 - Web-based tone and noise generator.
 - **[Online Tone Generator (20 Hz–20 kHz)](https://online-tone-generator.com/)** 🆓 🌐 - Browser tone generator with sine, square, triangle and sawtooth waveforms.
+- **[PedalSort Signal Chain Builder](https://pedalsort.com/tools/signal-chain-builder)** 🆓 🌐 - Browser-based guitar pedal signal-chain order and impedance advisor with Fuzz-before-Buffer warnings, amp FX loop splitting, and a companion mA power calculator across 6,307 measured pedals.
 - **[Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/)** 🆓 🌐 - Browser-based audio-to-MIDI converter using Spotify's Basic Pitch model, with a piano-roll preview; files are processed locally and never uploaded.
 - **[RemoveVocals](https://removevocals.app/)** 🆓 🌐 - Free vocal remover that runs in your browser. The model runs on your computer, so your audio is never uploaded.
 - **[Saturalabs Audio Waveform Viewer](https://www.saturalabs.com/audio-waveform-viewer)** 🆓 🌐 - Inspect short MP3 or WAV waveforms locally and export a static SVG or PNG image.
