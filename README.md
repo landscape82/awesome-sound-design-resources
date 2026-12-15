@@ -257,6 +257,7 @@
 - **[Saturalabs Audio Waveform Viewer](https://www.saturalabs.com/audio-waveform-viewer)** 🆓 🌐 - Inspect short MP3 or WAV waveforms locally and export a static SVG or PNG image.
 - **[SpeakerEject Surround Sound Test](https://speakereject.com/surround-sound-test/)** 🆓 🌐 - Free 5.1 and 7.1 tone and spoken-channel files for checking output routing on compatible playback systems.
 - **[The Audio Stuff Signal Generator](https://theaudiostuff.com/tools/signal-generator/)** 🆓 🌐 - Browser-based test signal generator for sine, square, triangle and sawtooth tones, white, pink, brown, blue and violet noise, frequency sweeps, and channel and polarity checks.
+- **[UMD Audio Tools](https://umd.designoasisco.com/tools)** 🆓 🌐 - Free browser audio utilities including waveform, trimmer, equalizer and loudness tools; files are processed locally and never uploaded.
 - **[Wavacity](https://wavacity.com/)** 🆓 🌐 - An online audio editor based on the Audacity codebase that runs in a web browser.
 - **[WaveTinker](https://wavetinker.com/)** 🆓 🌐 - Browser audio studio with 39 tools (slowed + reverb, bass boost, 8D, trim, convert, BPM and key finder); files are processed locally and never uploaded.
 
