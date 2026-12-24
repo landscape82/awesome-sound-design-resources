@@ -12,7 +12,7 @@
     "node": ">=22.23.4"
   },
   "dependencies": {
-    "@lucide/astro": "^1.91.0",
+    "@lucide/astro": "^1.94.0",
     "astro": "^7.5.2"
   }
 }
