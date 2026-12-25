@@ -255,6 +255,7 @@
 - **[Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/)** 🆓 🌐 - Browser-based audio-to-MIDI converter using Spotify's Basic Pitch model, with a piano-roll preview; files are processed locally and never uploaded.
 - **[RemoveVocals](https://removevocals.app/)** 🆓 🌐 - Free vocal remover that runs in your browser. The model runs on your computer, so your audio is never uploaded.
 - **[Saturalabs Audio Waveform Viewer](https://www.saturalabs.com/audio-waveform-viewer)** 🆓 🌐 - Inspect short MP3 or WAV waveforms locally and export a static SVG or PNG image.
+- **[SemitoneDock](https://semitonedock.com/)** 🆓 🌐 - Changes the pitch of a 16-bit 44.1 kHz WAV by whole semitones without changing its length; files up to 120 seconds are processed locally and never uploaded.
 - **[SpeakerEject Surround Sound Test](https://speakereject.com/surround-sound-test/)** 🆓 🌐 - Free 5.1 and 7.1 tone and spoken-channel files for checking output routing on compatible playback systems.
 - **[The Audio Stuff Signal Generator](https://theaudiostuff.com/tools/signal-generator/)** 🆓 🌐 - Browser-based test signal generator for sine, square, triangle and sawtooth tones, white, pink, brown, blue and violet noise, frequency sweeps, and channel and polarity checks.
 - **[Wavacity](https://wavacity.com/)** 🆓 🌐 - An online audio editor based on the Audacity codebase that runs in a web browser.
