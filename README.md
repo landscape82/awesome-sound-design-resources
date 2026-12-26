@@ -266,6 +266,7 @@
 - **[Gibber](https://gibber.cc/)** 🆓 🌐 - Live coding environment for audio and graphics in the browser.
 - **[p5.sound](https://p5js.org/reference/#/libraries/p5.sound)** 🆓 - Audio library for creative coding in the browser.
 - **[Retro SFX Lab](https://secondwindmc.github.io/retro-sfx-lab.html)** 🆓 🌐 - Browser-based retro game sound effect generator with pitch sweeps, noise control, presets, randomization, and local WAV export.
+- **[SoundboardTap](https://soundboardtap.com/)** 🆓 🌐 - Free browser-based Web Audio API soundboard and custom 12-pad studio with 376 procedural synth presets and offline 44.1kHz WAV export.
 - **[SoundTool](https://soundtool.tools)** 🆓 🌐 - Free browser-based virtual instruments (piano, drums, bass, beat maker) and audio utilities, in 14 languages.
 - **[Tone.js](https://tonejs.github.io/)** 🆓 - Web Audio framework for creating interactive music in the browser.
 - **[VolcaShare](https://volcashare.com/)** 🆓 🌐 - Online patch-sharing tool with browser emulators of the KORG Volca Bass and Volca Keys.
