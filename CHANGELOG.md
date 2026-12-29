@@ -2,8 +2,14 @@
 
 Entries below are appended automatically by the `readme-sync.yml` workflow whenever a merge to `main` adds new resources to `README.md`. An entry counts as new when both its name and its URL weren't in the list before (renamed, edited or moved entries aren't logged). Each block is timestamped (UTC) and lists the added lines verbatim.
 
-<!-- changelog-last-sha: 7fefd7a6113fed6babe814f79f0270b538baea43 -->
+<!-- changelog-last-sha: e3e8bd9b23b99d7e49ce93d180994cf37945701d -->
 <!-- changelog-entries-start -->
+## 2026-12-29 13:38 UTC
+
+Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/e3e8bd9b23b99d7e49ce93d180994cf37945701d
+
+- **[Vizz.fm](https://vizz.fm/audio-analyzer/)** 🆓 🌐 - Browser-based audio analysis for files or live input, with a scrolling spectrogram, spectrum analyzer, oscilloscope, vectorscope, LUFS meter, and key and BPM finder.
+
 ## 2026-12-09 14:02 UTC
 
 Commit: https://github.com/landscape82/awesome-sound-design-resources/commit/7fefd7a6113fed6babe814f79f0270b538baea43
