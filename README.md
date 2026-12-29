@@ -242,6 +242,7 @@
 - **[BandLab](https://www.bandlab.com/)** 🆓 🌐 📱 - Free online DAW with collaboration features.
 - **[Chrome Music Lab](https://musiclab.chromeexperiments.com/)** 🆓 🌐 - Collection of web-based music experiments and tools.
 - **[Soundtrap](https://www.soundtrap.com/)** 💰 🌐 - Collaborative online music studio (freemium with open source components).
+- **[SynthPulse](https://synthpulseai.com/)** 💰 🌐 - Browser studio for turning lyrics into vocal tracks and using the resulting audio to sequence music-video scenes.
 - **[TwistedWave Online](https://twistedwave.com/online)** 💰 🌐 - Browser-based audio editor with professional features.
 
 ### 📈 Online Analysis & Utilities
