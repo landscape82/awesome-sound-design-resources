@@ -112,7 +112,9 @@
 
 - **[Dragonfly Reverb](https://michaelwillis.github.io/dragonfly-reverb/)** 🆓 🖥️ - High-quality convolution and algorithmic reverb suite.
 - **[FreeEQ8](https://github.com/GareBear99/FreeEQ8)** 🆓 🖥️ - Open-source 8-band parametric EQ with linear phase, dynamic EQ and match EQ.
+- **[GlueMaid](https://github.com/GareBear99/GlueMaid)** 🆓 🖥️ - Free open-source zero-latency macro bus glue compressor (VST3/AU/Standalone, macOS/Windows/Linux), currently in alpha.
 - **[Gverb](https://github.com/swh/ladspa/tree/master/gverb)** 🆓 🖥️ - Versatile reverb algorithm with natural sound (part of the SWH plugins).
+- **[SpaceMaid](https://github.com/GareBear99/SpaceMaid)** 🆓 🖥️ - Free open-source zero-latency spatial reverb (VST3/AU/Standalone, macOS), currently in alpha.
 - **[SWH Plugins](https://github.com/swh/ladspa)** 🆓 🖥️ - Large collection of LADSPA audio processing plugins.
 - **[TAP Plugins](https://tap-plugins.sourceforge.net/)** 🆓 🖥️ - Collection of audio processing plugins including delays and reverbs.
 - **[Valhalla Supermassive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/)** 🆓 🖥️ - A popular plugin for creating massive reverbs and delays.
