@@ -278,6 +278,7 @@
 - **[BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)** 💰 🌐 - Archive of over 30,000 BBC sound effects, free for personal, educational and research use.
 - **[DailySounds](https://dailysounds.org/?ref=asdlist)** 🆓 🌐 - Free sound effects library for games, videos and podcasts, with commercial use allowed and credit optional.
 - **[Freesound](https://freesound.org/)** 🆓 🌐 - Collaborative database of Creative Commons-licensed audio snippets with analysis tools.
+- **[QuietStack UI Button Sounds Sampler](https://quietstacklabs.gumroad.com/l/free-ui-sounds-sampler?utm_source=awesome-sound-design&utm_medium=directory&utm_campaign=free-ui-sounds-sampler)** 🆓 🌐 - Six tap and success sounds for apps and games in brass, porcelain and wood (WAV, OGG, MP3); pay what you want from $0, no resale as sounds.
 
 ## 💎 Niche & Specialized Tools
 
