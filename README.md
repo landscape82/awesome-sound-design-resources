@@ -91,6 +91,7 @@
 - **[Giada](https://www.giadamusic.com/)** 🆓 🖥️ - Minimal audio tool for live sampling and loop manipulation.
 - **[Hydrogen](http://hydrogen-music.org/)** 🆓 🖥️ - An advanced drum machine and step sequencer.
 - **[LinuxSampler](https://github.com/linuxsampler/linuxsampler)** 🆓 🖥️ - High-performance audio sampler with gigasampler format support.
+- **[Loopea](https://useloopea.com/)** 🆓 🖥️ - Free royalty-free sample browser for macOS, Windows and Linux with BPM and key preview and drag to DAW.
 - **[PaulXStretch](https://sonosaurus.com/paulxstretch/)** 🆓 🖥️ - A tool for extreme time-stretching of audio, perfect for ambient and drone music.
 - **[Polyphone](https://www.polyphone-soundfonts.com/)** 🆓 🖥️ - Soundfont editor for creating and editing SF2 instruments.
 - **[Sitala](https://decomposer.de/sitala/)** 🆓 🖥️ - Drum sampler focused on ease of use and workflow.
