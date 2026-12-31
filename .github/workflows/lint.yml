@@ -27,7 +27,7 @@ jobs:
         run: npm run validate
 
       - name: Run markdownlint
-        run: npx markdownlint README.md CONTRIBUTING.md --config .markdownlint.json
+        run: npm run lint:md -- --config .markdownlint.json
 
   new-links:
     if: github.event_name == 'pull_request'
