@@ -250,6 +250,7 @@
 - **[ConvertirAudioAmp3](https://convertiraudioamp3.com/)** 🆓 🌐 - Free online audio-to-MP3 converter with trimming, mixing, and compression tools; no signup required, files processed on the server.
 - **[FindKeyBPM](https://findkeybpm.com/)** 🆓 🌐 - Browser-based key and BPM analyzer with Camelot codes; files are analyzed locally and never uploaded.
 - **[FLAC & Hi-Res Audio Checker](https://theaudiostuff.com/tools/hires-audio-checker/)** 🆓 🌐 - Browser-based FFT spectrum view of an audio file that shows where the frequency content stops and whether a sharp cutoff or lossy source is visible.
+- **[OGCruncher](https://sivochka.com/OGCruncher/)** 🆓 🌐 - Browser bit-crusher with bit depth, sample rate, saturation and filter controls and batch export to OGG, WAV or MP3; files are processed locally.
 - **[Online Tone Generator](https://onlinetonegenerator.com/)** 🆓 🌐 - Web-based tone and noise generator.
 - **[Online Tone Generator (20 Hz–20 kHz)](https://online-tone-generator.com/)** 🆓 🌐 - Browser tone generator with sine, square, triangle and sawtooth waveforms.
 - **[Plastic MP3 to MIDI](https://plastic.audio/mp3-to-midi/)** 🆓 🌐 - Browser-based audio-to-MIDI converter using Spotify's Basic Pitch model, with a piano-roll preview; files are processed locally and never uploaded.
