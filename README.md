@@ -279,6 +279,7 @@
 - **[BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)** 💰 🌐 - Archive of over 30,000 BBC sound effects, free for personal, educational and research use.
 - **[DailySounds](https://dailysounds.org/?ref=asdlist)** 🆓 🌐 - Free sound effects library for games, videos and podcasts, with commercial use allowed and credit optional.
 - **[Freesound](https://freesound.org/)** 🆓 🌐 - Collaborative database of Creative Commons-licensed audio snippets with analysis tools.
+- **[REVUPSOUND](https://www.revupsound.com/free-sound-effects)** 🆓 🌐 - Free WAV sound effects for video and games, no account or credit needed; the same site also sells packs.
 
 ## 💎 Niche & Specialized Tools
 
